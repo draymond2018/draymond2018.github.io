@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://draymond2018.github.io/parkour/sitemap.xml

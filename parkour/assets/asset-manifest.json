@@ -1,0 +1,45 @@
+{
+  "project": "Parkour Rebels",
+  "assets": {
+    "logo.png": {
+      "source": "assets/resources/ui/leap-rush/logo.png",
+      "treatment": "Copied unchanged"
+    },
+    "icon.png": {
+      "source": "artifacts/app-icon/rooftop-rebels-512.png",
+      "treatment": "Copied unchanged"
+    },
+    "gameplay-jump.png": {
+      "source": "artifacts/guide-tutorial/stage2-ledge/browser/03-boosted-apex.png",
+      "treatment": "Copied unchanged"
+    },
+    "gameplay-wall.png": {
+      "source": "artifacts/guide-tutorial/wall-jump/browser/3-right-jump.png",
+      "treatment": "Copied unchanged"
+    },
+    "gameplay-guide.png": {
+      "source": "artifacts/guide-tutorial/browser/guide-held-2.png",
+      "treatment": "Copied unchanged"
+    },
+    "runners.png": {
+      "source": "artifacts/skin-collection/review/all-runners.png",
+      "treatment": "Copied unchanged. The runner overview is cropped by CSS for character previews; its historical title is not displayed."
+    },
+    "hero.jpg": {
+      "source": "artifacts/app-icon/rooftop-rebels-source.png",
+      "treatment": "Mechanical JPEG export of original game key art using sips, quality 88; unchanged composition."
+    }
+  },
+  "map": {
+    "source": "assets/resources/street/us-states.json",
+    "treatment": "SVG generated from original geographical polygons; marketing stage-map preview, not a game screenshot"
+  },
+  "fonts": {
+    "source": "/Users/draymond/Documents/\u516c\u53f8\u8d44\u6599/\u7269\u6599/basketball/basketball/assets/fonts",
+    "license": "SIL Open Font License; assets/fonts/OFL.txt"
+  },
+  "generatedExports": {
+    "social-share.png": "review/promo.html?kind=social, Chrome render at 1200 x 630",
+    "favicon.png": "Mechanical 64 x 64 resize of game icon"
+  }
+}
